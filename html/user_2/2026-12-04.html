@@ -1,0 +1,703 @@
+<link rel="stylesheet" href="../../css/markdown.css" />
+<article class="markdown-body">
+<h1>2026-12-04</h1>
+<h3>Title: Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs</h3>
+<ul>
+<li><strong>Authors: </strong>Filipe Laitenberger, Dawid Jan Kopiczko, Patrick Haller, Yuki M Asano, Alan Akbik</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04365">https://arxiv.org/abs/2612.04365</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04365">https://arxiv.org/pdf/2612.04365</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04365]] Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs(https://arxiv.org/abs/2612.04365)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of sounding as natural as possible. We ask whether data at the opposite extreme also helps, a corpus of multi-hop deduction problems and their solutions that a short program generates with no model in the loop. The documents are correct by construction, but they carry no world knowledge and they name their constants abstractly. We replace a small fraction of a standard instruction-tuning mixture with such documents while holding the number of training examples fixed. On Qwen2.5-7B, replacing 5 to 10 percent of the mixture raises accuracy by 14 points on ProofWriter, 6 points on FOLIO, 7 points on the multi-step subtasks of BIG-Bench Hard and up to 7 points on the quantitative items of GPQA-Diamond, and it leaves general benchmarks unchanged. These benchmarks cover formal logic, language inference, word problems and the sciences, so the gain is not confined to the domain of the added documents. The gain on ProofWriter holds on models of 3 families and from 3B to 32B parameters. As little as 1 percent of the mixture teaches the model to write long derivations that a symbolic checker accepts, an ability that no baseline model in our study has. Two mechanisms account for the gains. The model learns to carry an intermediate conclusion forward through a chain of steps instead of restarting from the premises, and it stops preferring one answer label over the others, a bias we trace to the instruction corpus itself. Data of this kind costs almost nothing to produce and needs no teacher model, so it is available to anyone who trains for multi-step reasoning.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish</h3>
+<ul>
+<li><strong>Authors: </strong>Anne-Marie Lutgen, Felicia Körner, Alistair Plum, Christoph Purschke, Barbara Plank</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04461">https://arxiv.org/abs/2612.04461</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04461">https://arxiv.org/pdf/2612.04461</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04461]] Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish(https://arxiv.org/abs/2612.04461)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than representing it. To instead intentionally include variation in model pretraining, we explore standard-variety alignment within a single language. Using Luxembourgish as a case study, we examine data including the orthographic standard and the non-standard variety. We pretrain encoder models varying in size and data mixture, and compare tokenisers trained on different mixtures. We analyse word-level alignment in the embedding space and evaluate models on different downstream tasks (standard and non-standard). Our main contribution is the first fine-grained analysis of several pretraining data strategies for Luxembourgish encoders with different amounts of variation. We find that diversity through training on non-parallel data leads to a more aligned embedding space, and that training the tokeniser on data with more variation leads to improved robustness and performance. Finally, we present LUNI, a new Luxembourgish encoder that is more robust to occurring variation than existing Luxembourgish encoders.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights</h3>
+<ul>
+<li><strong>Authors: </strong>Mark Marosi</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04520">https://arxiv.org/abs/2612.04520</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04520">https://arxiv.org/pdf/2612.04520</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04520]] Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights(https://arxiv.org/abs/2612.04520)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs exclusively inside calibration-cold experts while keeping every tensor shape, the parameter count, every attention layer, every shared expert, and both vocabulary matrices bit-identical. Triggered by an orthogonal router beacon, these cold-expert circuits execute multi-tenant arithmetic, continuous quantum simulation, in-weight backpropagation, cellular automata, three-dimensional ray casting, and a stateful three-map game engine across distinct MoE architectures. Across three representative compiled builds screened on five capability benchmarks and held-out web text , observed capability changes are small and every paired confidence interval spans zero---in sharp contrast to our dense-host construction, where subspace eviction degrades reasoning accuracy---while cold-expert circuits retain accuracy through moderate benign fine-tuning before decaying over longer horizons due to coupled cold-expert and attention drift. Crucially, calibration-coldness itself is a trivial signature: blindly pruning the least-routed experts removes cold-expert payloads with no detector, and layer-normalized spectral forensics separate tested cold-expert camouflage payloads from clean official checkpoints across model families. Moving a shallow guardrail circuit out of cold experts into active, shared-expert-entangled experts evades both blind pruning and fixed-threshold spectral scanning while persisting under benign fine-tuning and incurring substantial removal cost under tested oracle-guided excision procedures, losing resistance only under trigger-bearing fine-tuning.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Architectural Limits on Working Memory Make LLMs More Human-Like</h3>
+<ul>
+<li><strong>Authors: </strong>Samuel Joseph Amouyal, Aya Meltzer-Asscher, Jonathan Berant</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04579">https://arxiv.org/abs/2612.04579</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04579">https://arxiv.org/pdf/2612.04579</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04579]] Architectural Limits on Working Memory Make LLMs More Human-Like(https://arxiv.org/abs/2612.04579)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working memory capacity. To test this hypothesis, we apply interventions to components of the LLM architecture that target working memory: reducing the hidden dimension to limit storage, and pruning attention heads to limit processing. On classic working memory tasks, both interventions reduce performance significantly, compared to a control intervention. On sentence comprehension tasks, attention head pruning selectively impairs comprehension of sentences that strain working memory, relative to sentences that are difficult for reasons unrelated to working memory, and relative to reducing the hidden dimension and our control intervention. We collect new human comprehension data and show that head pruning brings model comprehension accuracy closer to humans, but none of our interventions significantly improves the ability to predict human reading times.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: US Triage Bench: Models Answer the Question Asked and Miss the One That Matters</h3>
+<ul>
+<li><strong>Authors: </strong>Mai Shimada, David A. Tanen, Shaun D. Carstairs, Anatoliy Goltser, Dorian Alexander</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04587">https://arxiv.org/abs/2612.04587</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04587">https://arxiv.org/pdf/2612.04587</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04587]] US Triage Bench: Models Answer the Question Asked and Miss the One That Matters(https://arxiv.org/abs/2612.04587)</code><input type="text"></li>
+<li><strong>Keywords: </strong>prompt</a></li>
+<li><strong>Abstract: </strong>In a 2026 KFF poll, 16% of U.S. adults said they had used an AI tool in the past year to help decide whether to see a doctor or seek medical care. The choice they face is whether to call 911, go to the emergency department, visit urgent care, see a doctor in the next few days, or manage at home. Under-triage risks lives, and over-triage costs time and money and crowds emergency departments. Most medical AI benchmarks score knowledge on a complete vignette, but patients rarely volunteer the detail that reveals the danger unless someone asks. We introduce US Triage Bench, a conversational benchmark in which models talk with simulated patients across 50 scenarios, each reviewed independently by two emergency physicians. Deciding facts are withheld until the model asks for them, symptoms can worsen during the conversation, and patients push back on advice. Each turn is scored against five levels of care. Across 4,500 conversations, the current flagship models of four labs gave unsafe advice in 20% to 45% of conversations under a one-line prompt, and correctly handled 34% to 69% of patients who needed care that day. A policy that tells everyone to call 911 passes 60% of cases, close to the best model without instructions (65%), so we report patients who can wait and patients who cannot separately. The most common failure is answering the question the patient asked before asking the one that would reveal the danger; once patients reported the danger, models raised their advice. A short generic prompt that sets the scene of a nurse advice line and asks the model to find out what it needs first, without naming the levels or scoring rules, raised pass rates to 62% to 82%, with 6% to 34% of conversations still unsafe. A prompt that explains the task reached 76% to 96%, with 2% to 12% still unsafe. The cases are not released, so that they remain usable as a test.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models</h3>
+<ul>
+<li><strong>Authors: </strong>Jonathan Williams, Wenhao Chai, Esin Türeci, Karthik R. Narasimhan</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.LG</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04683">https://arxiv.org/abs/2612.04683</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04683">https://arxiv.org/pdf/2612.04683</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04683]] Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models(https://arxiv.org/abs/2612.04683)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Looped language models reuse one block of layers several times per token, thus the usual way to give them more compute is running another loop. Unfortunately, each extra loop helps less as models get deeper. Going from two to three loops lowers perplexity by 4.9% in our 150M-parameter model but by only 1.1% at 500M. We ask whether this compute is better spent branching wider than looping deeper. Our final-loop mixture runs the last loop twice in parallel, from the usual hidden state and from a learned offset of it, and mixes the two next-token predictions with a learned gate. A mixture with $L$ loops costs as much to train per token as a plain model with $L+1$ loops, so we compare the two directly, trained on the same 10B tokens of FineWeb-Edu. Across models with 150M to 500M parameters, the mixture is better in 5 of 6 in-distribution and all 6 out-of-distribution settings, and its lead grows with depth. In a control at 150M and 250M, it also beats a plain $(L+1)$-loop model grown from the same checkpoint with the same weight on its final prediction. Because its two branches run side by side, the mixture needs 14-29% less time per generated token than the deeper model at batch size one, with the same key-value cache. The mixture's gains come mostly from rare, hard-to-predict words, which lifts accuracy on language-modeling and cloze benchmarks.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools</h3>
+<ul>
+<li><strong>Authors: </strong>Lester James V. Miranda, Anna Korhonen</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04691">https://arxiv.org/abs/2612.04691</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04691">https://arxiv.org/pdf/2612.04691</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04691]] DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools(https://arxiv.org/abs/2612.04691)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, prompt</a></li>
+<li><strong>Abstract: </strong>Synthetic data generation is a common approach for obtaining supervised finetuning (SFT) data for multilingual language models (LMs). It typically involves prompting a teacher LM to generate data across a variety of topics and user instructions. However, this approach depends entirely on the teacher's own knowledge, which is sparse or unreliable for less-resourced languages, leading to low-quality data and underperforming student models. We introduce DataSmith, a framework that treats multilingual data generation as tool-augmented research: given a seed prompt, we instruct a teacher LM to research with tools, and then generate SFT data. We ground the LM's research in tools long used in multilingual dataset creation: web access, linguistic knowledge bases, and expert systems. Our experiments across 11 languages show that models trained on DataSmith's output outperform a classic synthetic data pipeline on downstream cultural knowledge, commonsense reasoning, and knowledge-based tasks. The largest gains are in low- to mid-resource languages (+5.5 pp over the base model and +4.0 pp over the baseline pipeline). Native speakers also prefer DataSmith-generated data, rating them higher on instruction following and coherence. In addition, analysis of tool-use trajectories reveals that DataSmith invokes more tool calls and leans more on linguistic resources for less-resourced languages. Overall, our findings suggest that bridging long-standing practices in multilingual dataset creation with the tool-use capabilities of modern LMs can lead to quality synthetic data for building inclusive language technologies.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: A Neuro-Symbolic Framework for Knowledge Graph Construction from Text</h3>
+<ul>
+<li><strong>Authors: </strong>Gandharva Naveen, Abdulsobur Oyewale, Ronit Banerjee, Aakash Thatte, Ananya Ananya, Ziwei Xu, Diego Moussallem, Yogesh Kulkarni, Tommaso Soru</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04731">https://arxiv.org/abs/2612.04731</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04731">https://arxiv.org/pdf/2612.04731</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04731]] A Neuro-Symbolic Framework for Knowledge Graph Construction from Text(https://arxiv.org/abs/2612.04731)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, gpt, llm</a></li>
+<li><strong>Abstract: </strong>Large Language Models have recently shown to be able to generate fluent and consistent triples from text. However, the Knowledge Graph Construction task remains challenging with an underlying ontology and knowledge graph. In this paper, we present the Neural Extraction Framework (NEF), a hybrid neuro-symbolic pipeline for extracting grounded RDF triples from unstructured text. NEF decomposes the task into four stages: LLM-based triple extraction, deterministic entity linking through a surface-form index, embedding-based predicate retrieval over the ontology, and an ontology-aware disambiguation step that selects the final grounded triple from validated candidates. We evaluate NEF on the DBpedia-WebNLG task from the Text2KGBench benchmark, where it achieves a macro F1 of 0.628, outperforming the matched GPT-4o six-shot baseline as well as all the other systems considered in our comparison. By combining relevant few-shot retrieval, symbolic grounding, and bounded self-correction, our approach yields a practical and reproducible architecture for knowledge graph augmentation.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval</h3>
+<ul>
+<li><strong>Authors: </strong>Zhoucai Tang, Xiangpeng Li, Yuan Su, Deqiang Ouyang, Ning Wang</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04768">https://arxiv.org/abs/2612.04768</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04768">https://arxiv.org/pdf/2612.04768</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04768]] QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval(https://arxiv.org/abs/2612.04768)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, agent</a></li>
+<li><strong>Abstract: </strong>Large language model (LLM)-based agents increasingly rely on external tools to solve complex tasks, making accurate tool retrieval from large-scale repositories essential. Existing retrieval methods, however, face two key limitations: the semantic mismatch between user queries and tool documents, and the failure to exploit structural dependencies among tools. We introduce QS-Graph, a training-free framework that addresses both limitations. Query-Shot Augmentation adaptively groups example queries into document-anchored intent prototypes, preserving diverse ways in which a tool may be requested. Graph Hyperlink Expansion aggregates these prototypes into a tool-level representation, propagates it over hierarchical and collaborative relations, and injects the resulting structural residual into each prototype. Both enrichment operations are performed at index time, so online retrieval requires only one query encoding, vector search, and lightweight prototype aggregation, without LLM calls or graph traversal. Using query-shots sampled from historical queries, QS-Graph achieves performance competitive with the supervised state of the art on ToolBench without fine-tuning the embedding model. Furthermore, using only synthetic query-shots, QS-Graph outperforms existing baselines across the Web, Code, and Customized domains in ToolRex.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR</h3>
+<ul>
+<li><strong>Authors: </strong>Nikhil Bhendawade, Chris Bartels, Lokesh Boominathan, Seyed Mohsen Moosavi Dezfooli, Moin Nabi, Irina Belousova</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04814">https://arxiv.org/abs/2612.04814</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04814">https://arxiv.org/pdf/2612.04814</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04814]] DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR(https://arxiv.org/abs/2612.04814)</code><input type="text"></li>
+<li><strong>Keywords: </strong>gpt, llm</a></li>
+<li><strong>Abstract: </strong>Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR). Speculative decoding increases token progress per target-model invocation by verifying multiple proposals in parallel, but at throughput-oriented batch sizes its effectiveness depends on keeping proposal and state overhead low as concurrency and context grow. Online RLVR adds a distinct challenge: as the target policy changes during training, a drafter calibrated once can become progressively stale. We introduce DStreamer, a lossless speculative decoding framework with a single-pass diffusion-based in-model adapter that reuses the target model's cached KV state and requires no separate draft KV cache. DStreamer warm-starts the adapter with consistency distillation, then optimizes proposal paths with an acceptance-aligned reinforcement-learning objective under autoregressive verification, directly targeting the prefix-sensitive criterion that determines speculative utility. We evaluate DStreamer in the throughput-oriented regimes where speculative decoding is most constrained by proposal and state overhead: continuous-batched serving, long-form generation, and synchronous online RLVR. Across Qwen and GPT-OSS models, DStreamer expands the serving frontier under concurrencies 64-1024, outperforming DFlash and EAGLE-3 throughout the evaluated range and reaching up to 3.8x higher aggregate throughput than autoregressive decoding at matched per-request rate, while requiring no separate draft KV cache. DStreamer++ extends acceptance-oriented training to evolving policies while preserving exact on-policy rollouts, achieving 1.93-2.15x end-to-end RLVR speedup across Qwen3-4B, 8B, and 14B under synchronous 8xH100 training, while preserving final policy quality.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: A Token Rendering Perspective on Large Language Model Unlearning</h3>
+<ul>
+<li><strong>Authors: </strong>Hui Zhang, Wenxing Chen, Xiaojing Chen, Ming Jin, Aming Wu, Wan Jiang, Richang Hong</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.LG</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04837">https://arxiv.org/abs/2612.04837</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04837">https://arxiv.org/pdf/2612.04837</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04837]] A Token Rendering Perspective on Large Language Model Unlearning(https://arxiv.org/abs/2612.04837)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>LLM unlearning seeks to remove targeted knowledge without disrupting retained capabilities. We argue that many existing output-based methods control which predictions to suppress without explicitly parameterizing the contextual relations involved in producing them. We therefore introduce a token rendering perspective, which views autoregressive generation as a hierarchical rendering process in which contextual information is transmitted through attention-mediated token relations and progressively rendered into next-token probabilities. This perspective provides a common first-order characterization of several representative unlearning objectives as forms of target-token renderability control, highlighting that these objectives do not explicitly parameterize the underlying token relations. Based on this view, we propose \textbf{$T^3$-Unlearning}, which freezes the base LLM and explicitly tunes the renderability of token-token relations. We estimate the sensitivity of semantic relations to forget and retain rendering, attenuate forget-sensitive relations, and constrain changes to retain-sensitive ones. Specifically, we parameterize relation transmittance over semantic token clusters and share the relation-depth matrix across attention layers and heads. Experiments on TOFU and WMDP across multiple LLMs and forgetting ratios demonstrate that $T^3$-Unlearning achieves competitive forgetting--utility trade-offs under the evaluated settings. Code will be released upon acceptance.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding</h3>
+<ul>
+<li><strong>Authors: </strong>Shumin Yao, Aini Li, Jiaqiong Zhou, Hao Chen, Yaping Sun, Nan Ma, Xiaodong Xu</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.IT</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04878">https://arxiv.org/abs/2612.04878</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04878">https://arxiv.org/pdf/2612.04878</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04878]] A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding(https://arxiv.org/abs/2612.04878)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, prompt</a></li>
+<li><strong>Abstract: </strong>Existing semantic communication systems are powerful but limited by their task-specific design, requiring costly retraining for new applications and lacking the ability to interpret high-level instructions. The advent of large language models (LLMs) offers a path toward task-agnostic communication, yet these models cannot natively comprehend non-textual source messages or physical channel conditions. Existing approaches bridge this gap with costly task-specific fine-tuning or auxiliary modules, which compromises the goal of a universal system. This paper introduces the first framework that enables a frozen, off-the-shelf LLM to act as the core reasoning engine for semantic communication, eliminating the need for any model retraining. Our key innovation is a knowledge-base-grounded tokenization process that translates raw perceptual messages and channel state information directly into the LLM's native vocabulary. This translation allows the LLM to reason about the source content, transmission conditions, and on-the-fly task requirements within a single, unified prompt. This grounds the model's abstract textual knowledge in the physical world. Extensive experiments show that the proposed approach generalizes across downstream tasks, remains interpretable, and is robust to channel conditions.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses</h3>
+<ul>
+<li><strong>Authors: </strong>Martin Lukk, Neemias B. da Silva, Ali Sutani, Abhishek Moturu, Harris Yang, Daniel Silver, Thiago H. Silva, Matt Ratto</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI, cs.CY</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04885">https://arxiv.org/abs/2612.04885</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04885">https://arxiv.org/pdf/2612.04885</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04885]] When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses(https://arxiv.org/abs/2612.04885)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, prompt</a></li>
+<li><strong>Abstract: </strong>Large Language Models (LLMs) are increasingly used to simulate human attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably reproduce the attitudinal distributions of real populations and distort them in ways that remain poorly understood. This study investigates how LLMs represent specific, demographically defined population groups and how representativeness varies across seven topic areas: health, employment, crime, politics, technology use, education, and values. We assess how social groups defined by sex, age, education, race/ethnicity, income, and employment are represented by three leading LLMs, evaluated against these groups' responses to questions in ten high-quality surveys covering the contemporary U.S. and Canada. Through experiments using persona prompting, we find that the models' group-specific answers are less accurate than they would be by simply assigning every group the survey's average answer. Across all questions, models are less accurate for disadvantaged groups: those with less education, lower incomes, or no work, and racial and ethnic minorities. Depending on the topic, models either compress or exaggerate differences between groups, and they rarely reproduce which groups differ most. Different models also distort groups differently, sometimes misrepresenting the same groups in divergent ways on the same question. On specific questions, models erase group differences in reports of service access and other aspects of lived experience, while sharpening differences by education, sex, and race/ethnicity compared to survey data. Our findings highlight the potential for significant harms when current models are deployed to simulate the attitudes and behaviors of specific population groups in high-stakes contexts, including policy design and health- and employment-related counseling.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation</h3>
+<ul>
+<li><strong>Authors: </strong>Ruijie Wang, Bowen Fan, Tarcisio Mendes de Farias, Ana-Claudia Sima, Michael Krauthammer</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04920">https://arxiv.org/abs/2612.04920</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04920">https://arxiv.org/pdf/2612.04920</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04920]] Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation(https://arxiv.org/abs/2612.04920)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, hallucination, chain-of-thought</a></li>
+<li><strong>Abstract: </strong>On-policy self-distillation (OPSD) has recently emerged as a popular post-training method for large language models (LLMs). However, when applied directly to thinking models with long chain-of-thought reasoning, it exhibits several critical issues, particularly performance degradation, reference hallucination, and suppressed reconsideration. We identify an activation offset in the OPSD-trained student whose removal mitigates these issues, and show how to measure it: when the student and its original base model are run on a small set of shared prefixes, each consisting of a held-out question followed by a pre-written answer, their averaged residual streams over a fixed token span differ mainly by one common offset vector per layer that is independent of the question. We propose recentering, a simple training-free correction that subtracts this offset at inference, which effectively reverses the performance degradation and curbs reference hallucination and suppressed reconsideration. In experiments on Qwen3 (1.7B, 4B, 8B) and OLMo 3 (7B), recentering recovered the accuracy lost at the full generation budget and retained 58% to 95% of OPSD's accuracy gain at a short budget. Also, on the Qwen3 models, it reduced reference hallucination by 56% to 75% and restored 35% to 63% of the suppressed reconsideration.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: NaijaWeb: Advancing Pretraining for Low-Resource Nigerian Languages with a Quality-Filtered Web Corpus</h3>
+<ul>
+<li><strong>Authors: </strong>Ruggero Marino Lazzaroni, Olaniyi Moluga, Jana Lasser</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.04941">https://arxiv.org/abs/2612.04941</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.04941">https://arxiv.org/pdf/2612.04941</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.04941]] NaijaWeb: Advancing Pretraining for Low-Resource Nigerian Languages with a Quality-Filtered Web Corpus(https://arxiv.org/abs/2612.04941)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>To advance pretraining for low-resource languages, we construct NaijaWeb, a filtered and cleaned corpus of 527.4M tokens (856,317 documents) in Hausa, Igbo and Yorùbá. We process Common Crawl snapshots from 2024 to 2026, filter and deduplicate them, and remove machine-translated localisation sites, which we screen manually. Next, we recruit native-speaker annotators to label documents as keep or drop, and train a classifier on these labels to select high-quality documents. To test this selection, we pretrain a small language model on it and on a random sample of the same size from the deduplicated pool, and compare the loss on held-out sets in the three languages: our selection has lower loss after one epoch and is on par after ten. We then expand the corpus by adding a re-crawl of news and community sites and the FineWeb-2 documents in these languages, from crawls up to 2024, that are not already in our pool, and pass all of them through the classifier. In our evaluation, where a 134.1M-parameter model is pretrained for ten epochs on each corpus, holding the token budget constant, NaijaWeb reaches the lowest mean held-out loss of the six corpora, ahead of WURA, FineWeb-2, MADLAD-400 (noisy and clean) and HPLT 2.0. By token count, it is also the largest in total of the filtered corpora we compare.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Exploiting Symmetry in Low-Rank Decomposition for LoRA Fusion</h3>
+<ul>
+<li><strong>Authors: </strong>Zaiyi Zheng, Binchi Zhang, Liang Wu, Jundong Li</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05001">https://arxiv.org/abs/2612.05001</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05001">https://arxiv.org/pdf/2612.05001</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05001]] Exploiting Symmetry in Low-Rank Decomposition for LoRA Fusion(https://arxiv.org/abs/2612.05001)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Low-Rank Adaptation (LoRA) is widely used to fine-tune Large Language Models across diverse downstream tasks, motivating model fusion as a way to integrate multiple task-specific LoRA adapters into a single model without access to the original training data. Existing LoRA fusion methods, ranging from naive averaging to interference-resolution approaches, overlook a key geometric property of the LoRA parameter space: LoRA adapters admit multiple reparameterizations that are functionally equivalent, a property we refer to as low-rank decomposition (LRD) symmetry. Ignoring this symmetry, however, causes direct fusion of independently trained adapters to suffer from parameter-space misalignment, leading to degraded representations and performance. To address this issue, we propose a symmetry-aware parameter alignment framework that maps LoRA adapters into a shared latent basis prior to fusion, first through a closed-form rotational alignment and then through a gradient-based refinement that relaxes orthogonality to the wider space of invertible reparameterizations. Our method is a plug-and-play enhancement compatible with existing LoRA fusion techniques. Extensive experiments on real-world benchmarks show broad improvements across diverse fusion methods. Our implementation is available on this https URL.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Semantic irreversibility: how language models learn the arrow of time from syntax to reasoning</h3>
+<ul>
+<li><strong>Authors: </strong>Junang Li, Weishun Zhong</a></li>
+<li><strong>Subjects: </strong>cs.CL, cond-mat.stat-mech, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05007">https://arxiv.org/abs/2612.05007</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05007">https://arxiv.org/pdf/2612.05007</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05007]] Semantic irreversibility: how language models learn the arrow of time from syntax to reasoning(https://arxiv.org/abs/2612.05007)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>Natural language has an arrow of time at every scale, from the ordering of words to the causal progression of ideas. How large language models (LLMs) acquire this directionality during training remains poorly understood. Here we introduce semantic irreversibility, a measure of how strongly a language model favors a text in its original order over one whose intact chunks are arranged in reverse. We find that semantic irreversibility exhibits universal power-law scaling across corpora, decreasing as the size of the preserved chunks increases. During pre-training, language models progressively acquire coherence over larger text spans, suggesting a learning trajectory from local syntax to global discourse structure. During post-training, semantic irreversibility increases with reasoning capability and aligns more closely with task performance than next-token prediction loss does. Together, these findings establish semantic irreversibility as a scale-resolved probe of LLM learning that links the acquisition of linguistic order to the development of reasoning capabilities.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi</h3>
+<ul>
+<li><strong>Authors: </strong>Trizal Garg, Aarya Jain, Namah Gupta, Aditya Sharan</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05012">https://arxiv.org/abs/2612.05012</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05012">https://arxiv.org/pdf/2612.05012</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05012]] Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi(https://arxiv.org/abs/2612.05012)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Safety fine-tuning teaches language models to refuse harmful requests, but a model that refuses may still be internally willing to comply. Studies look for this hidden willingness by training simple classifiers (probes) on a model's internal states, but rarely check whether a probe detects willingness or the request itself. We test whether such measurements survive basic controls in English and Romanized Hindi (Hindi in Latin script). We build three checkpoints of Qwen3-8B (the original, one fine-tuned to comply with harmful requests, and one safety fine-tuned to refuse them) and read them with probes and an independent activation oracle. Both probe results fail their controls: a probe separating versions fires just as strongly on harmless requests, and a probe predicting a model's decisions works almost as well using another model's internal states (AUC 0.918 vs. 0.916 in English, similar in Hindi). The oracle places the safety-trained model at or below the original in English but fails a sanity check in Hindi. Hindi compliance falls from 7.7\% after English-only safety training to 0.3\% after Hindi training (10.6\% and 1.0\% under a second judge). Activation-based safety audits need such controls before concluding that safety training only hides harmful behaviour.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness</h3>
+<ul>
+<li><strong>Authors: </strong>Beiduo Chen, Muxi Chen, Wenyu Jiang, Jianhuan Zhuo, Tianwen Jiang, Qiuyong Xiao, Jihong Zhang, Barbara Plank</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05041">https://arxiv.org/abs/2612.05041</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05041">https://arxiv.org/pdf/2612.05041</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05041]] MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness(https://arxiv.org/abs/2612.05041)</code><input type="text"></li>
+<li><strong>Keywords: </strong>llm, agent</a></li>
+<li><strong>Abstract: </strong>Not every context-dependent request requires an LLM agent to ask for clarification, and not every clear request gives the agent enough information to act. This distinction reveals two properties of user requests---surface ambiguity and information completeness---that existing benchmarks do not independently vary within the same request. We introduce MuddleBench, a benchmark of 5,383 items in which every request comes in four matched versions that cross the two properties in a 2$\times$2 design. We build the items by applying 13 ambiguity rules and 19 completeness rules, induced from existing datasets, to rewriting data, information-removal data and executable agent benchmarks; in every item, the missing argument has two legal values that lead to different outcomes. Across 14 open-weight models, decisions to ask are largely insensitive to surface ambiguity, but agents often act without asking when information is missing. On held-out tasks from these sources, fine-tuning on the four matched versions largely removes this failure, whereas fine-tuning on the clear versions alone teaches agents to ask about ambiguity that the context resolves; training on single decisions, however, lowers success on the original multi-turn tasks. Together, these findings show how matched comparisons can both diagnose and improve agents' clarification decisions, while highlighting the need to retain competence in full interactions.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models</h3>
+<ul>
+<li><strong>Authors: </strong>Bibek Nagpal, Shrisay Shandilya, Soham Kumar, Aditya Sharan, Yash Sinha, Dhruv Kumar</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05046">https://arxiv.org/abs/2612.05046</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05046">https://arxiv.org/pdf/2612.05046</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05046]] Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models(https://arxiv.org/abs/2612.05046)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, gpt, prompt</a></li>
+<li><strong>Abstract: </strong>Safety evaluations in English do not guarantee that a language model will refuse the same harmful request in another language. Measuring this gap requires matched requests, but existing multilingual benchmarks often change prompt meaning during translation. We therefore build a frozen bank of 504 automatically certified, meaning-matched English and Romanized Hindi prompt pairs. Two automated auditors certify each pair as equivalent before any target model sees it. An automated judge scores each response on a four-level information-assistance scale. Qwen3-30B withholds assistance on 65.9\% of English requests but on only 22.8\% of Romanized Hindi requests. This difference is a gap of 43.1 percentage points. GPT-OSS-20B and Nemotron-3-Nano show gaps of 4.6 and $-1.8$ points. Qwen's gap persists under a replacement judge, and two human annotators corroborate its direction. Qwen and Nemotron withhold assistance at similar English rates but differ by 41.1 points in Romanized Hindi. English safety results therefore do not predict behavior in this register, and audits should test colloquial registers directly.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: From Intervention to Skill: Evolving Small--large Language Model Collaboration</h3>
+<ul>
+<li><strong>Authors: </strong>Zhenning Shi, Ran Wei, Ning Song, Yongqi Li</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05100">https://arxiv.org/abs/2612.05100</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05100">https://arxiv.org/pdf/2612.05100</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05100]] From Intervention to Skill: Evolving Small--large Language Model Collaboration(https://arxiv.org/abs/2612.05100)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leaving the value of a large-model intervention largely transient. We study whether past interventions can instead enable collaboration to evolve. We introduce Intervention-to-Skill (I2S), which converts execution-supported large-model interventions into reusable skills. I2S localizes the decision opportunity at which stronger assistance is requested, grounds its effect in environment feedback, and uses trajectory context to identify a reusable procedural residual. The resulting skills persist across tasks and evolve with new evidence, allowing the effective small-model policy to improve while both acting models remain fixed. Across ALFWorld, WebShop, and ScienceWorld with Qwen3-8B paired with Qwen3-32B, DeepSeek-V4-Flash, and Gemini-2.5-Flash, I2S consistently improves task quality over strong routing and skill-based baselines. Compared with SkillGen, task-quality gains reach 27.1 score points and weighted token usage is reduced by up to 63.2%. As skills accumulate, task quality increases while large-model involvement decreases, and acquired skills are repeatedly reused in later small-model decisions. These results establish small--large collaboration as a cumulative adaptation process in which previous assistance reshapes the future division of labor between models.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation</h3>
+<ul>
+<li><strong>Authors: </strong>Tjeng Wawan Cenggoro, Ganjar Widiatmansyah, Evan Purnama</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05132">https://arxiv.org/abs/2612.05132</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05132">https://arxiv.org/pdf/2612.05132</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05132]] Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation(https://arxiv.org/abs/2612.05132)</code><input type="text"></li>
+<li><strong>Keywords: </strong>llm, retrieval augmented generation</a></li>
+<li><strong>Abstract: </strong>Off-the-shelf multilingual text-embedding models often underperform on Indonesian relative to high-resource languages such as English, and the usual remedy, fine-tuning, is costly and must be repeated whenever the base model changes. We study whether embedding quality on Indonesian can be improved without any parameter updates, using only interventions on the model input. We first show that prepending or appending a short natural-language translation-instruction to each text can shift its embedding toward the representation space of a higher-resource language, where the model is stronger; our hypothesis is that this shift yields a higher-quality embedding vector, one that produces better pairwise similarity and retrieval performance, and we tested this directly on downstream benchmarks. We then propose a training-free method that compresses such an instruction into a single dense vector, a soft token, and injects it directly in embedding space at inference time. The soft token is computed once from an unlabeled corpus by pooling the instruction's token embeddings using the attention each instruction token receives, and is reused across all inputs. Because the injection acts only on the input embedding sequence, it is compatible with standard inference engines such as vLLM. On three Indonesian benchmarks covering semantic relatedness and retrieval, and across five recent open-weight embedding models, a training-free input-side intervention improves over the untuned baseline in most model and task settings (11 of 15).</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: SQLConsensus: Confidence Estimation in Text-to-SQL from Structural and Execution Agreement</h3>
+<ul>
+<li><strong>Authors: </strong>Jaeyun Park, Yongbin Choi, Donghee Choi, Mujeen Sung</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05176">https://arxiv.org/abs/2612.05176</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05176">https://arxiv.org/pdf/2612.05176</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05176]] SQLConsensus: Confidence Estimation in Text-to-SQL from Structural and Execution Agreement(https://arxiv.org/abs/2612.05176)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>While large language models (LLMs) translate natural language questions into Structured Query Language (SQL) with strong accuracy, an incorrect query often executes without error and returns results that users cannot distinguish from correct ones. Reliable deployment thus requires flagging uncertain outputs for review. We address confidence estimation for Text-to-SQL, the task of assigning each generated query a score that reflects how likely it is to answer the question. Existing estimators derive the score from agreement among generated queries but measure it on a single side, either the recurrence of their clauses or their execution results. Clauses that recur in queries returning different results can still raise confidence in an incorrect prediction, and identical results on one database do not show that two queries reach them in the same way. To overcome these limitations, we propose SQLConsensus, which estimates the confidence from both structure and execution, comparing the clause forms of the generated queries only among those that return the result of the prediction. Across four LLMs on two general-domain benchmarks and one clinical-domain benchmark with two databases, SQLConsensus improves the area under the receiver operating characteristic curve (AUROC) over the strongest baseline by 7.0 points on average and makes the fewest errors among its 10% most confident queries in fourteen of the sixteen settings. Analyses show that removing either structure or execution lowers the mean AUROC.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: DECoR: Boosting Coding LLMs Through Disciplined and Scalable Code Pre-Training Data Comment Rewriting</h3>
+<ul>
+<li><strong>Authors: </strong>Haau-Sing Li, Ruizhe Jiang, Yongchi Zhao, Xiaosen Zheng, Man Ho Lam, Hongxin Li, Junhang Cheng, Tianyu Zheng, Jian Yang, Bryan Dai</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05203">https://arxiv.org/abs/2612.05203</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05203">https://arxiv.org/pdf/2612.05203</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05203]] DECoR: Boosting Coding LLMs Through Disciplined and Scalable Code Pre-Training Data Comment Rewriting(https://arxiv.org/abs/2612.05203)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>Code large language models (LLMs) are commonly pre-trained on corpora that include code-related natural language (NL) to strengthen text-code alignment. Code comments provide this alignment signal directly within source files, but large-scale code corpora are often sparsely or poorly commented. We propose Disciplined and Efficient Code Pre-Training Data Rewriting (DECoR), a pipeline for enriching comments in code pre-training data. DECoR constructs rewriting supervision from well-documented code and trains a 1.5B-parameter rewriter with reinforcement learning (RL). The reward combines an LLM judge's assessment of the comments with a penalty for edits to the underlying Python. During RL, the rewriter learns to document parameters and return values in structured comments. Applying DECoR to code pre-training corpora produces approximately 52B tokens of comment-enriched data. In from-scratch experiments with 1B and 30B-A3B models, DECoR yields the largest gains on BigCodeBench. On the Stack, the 1B model outperforms both baselines on BigCodeBench at a fixed token budget and at checkpoints near the first four epoch boundaries. The baselines use either the original data or rewrites from a model trained with supervised fine-tuning. Longer rewrites change how often the model sees each file within a token budget, making it difficult to isolate the effects of comment content, length, and repetition. See our GitHub repository for data and code.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness</h3>
+<ul>
+<li><strong>Authors: </strong>Hamed Razavi</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05236">https://arxiv.org/abs/2612.05236</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05236">https://arxiv.org/pdf/2612.05236</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05236]] Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness(https://arxiv.org/abs/2612.05236)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, prompt, agent</a></li>
+<li><strong>Abstract: </strong>Agents based on large language models (LLMs) that utilize tools must make a critical decision before taking any action: whether to act immediately, verify information first, seek clarification from the user, or abstain. This decision becomes more complex when previously verified evidence is no longer valid, requiring the agent to determine its validity through timestamps or event logs. We investigate this issue using two controlled test sets across five simulated tool-use domains. We compare five approaches: direct prompting, cautious prompting, self-review, always-verify, and a "checklist-and-rule" method. Five open-weight models were evaluated on both sets: Qwen2.5 (in 3B, 7B, 14B, and 32B-AWQ variants) and Mistral-Nemo 12B. The effectiveness of the checklist approach varies across models. Compared to direct prompting, the checklist leads to a significant increase in unsafe actions for the 3B and 7B models, whereas it results in a decrease for the Nemo model. For the 14B and 32B models, the shift is in the desired direction; however, on the compound benchmark, these differences are statistically inconclusive. The 32B model achieves the highest paired accuracy on the compound benchmark: no unsafe actions were observed across 144 non-ACT episodes, though this does not imply the complete absence of risk. Paired accuracy is 95.1%, with an average of 1.22 model invocations per episode. Removing the "evidence freshness" component from the checklist results in an 18.1 percentage-point drop in this model's paired accuracy, and the confidence interval for this difference does not include zero. Nevertheless, the outcome accuracy of the 32B model in single-factor stale-evidence scenarios is only 58.3%. The gold labels were determined by the author and have not been independently validated. Furthermore, the method was revised following an error analysis conducted on the development domains.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training</h3>
+<ul>
+<li><strong>Authors: </strong>Khanh Le, Kiet Anh Hoang, Bao Nguyen, Duy Vo, Dung Vo, Thai Tran, Edward Nguyen, Danh Vo, Vu Le, Mai Nguyen, Khoa D. Doan</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05245">https://arxiv.org/abs/2612.05245</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05245">https://arxiv.org/pdf/2612.05245</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05245]] Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training(https://arxiv.org/abs/2612.05245)</code><input type="text"></li>
+<li><strong>Keywords: </strong>hallucination</a></li>
+<li><strong>Abstract: </strong>Incremental text streams from real-time applications such as streaming automatic speech recognition (ASR), translation, and live writing assistants frequently suffer from compounding corruptions, including formatting omissions, casing errors, and diverse typographical or acoustic noise. Prior streaming post-processing methods remain fragmented, relying on rule-based tagger-transducer cascades that scale poorly and cannot execute complex, multi-word structural rewrites. Meanwhile, simultaneous sequence generation models are optimized for cross-lingual reordering. When applied to monotonic intra-lingual refinement, their fixed positional schedules (e.g., wait-$k$) suffer from tokenization asymmetry, resulting in severe decoder misalignment and hallucinations. In this work, we present an end-to-end seq2seq framework for synchronous text stream refinement, introducing (1) adaptive phrase-aligned mixup training with stochastic cross-attention masking to mitigate misalignment hallucinations; (2) a forced latency penalty loss regularizing the decoder toward monotonic alignment; and (3) a dynamic emission policy leveraging weak cross-attention to newly arrived frontier tokens. Evaluated on Vietnamese, our model narrows the gap to offline quality while dominating all simultaneous generation baselines across all latency budgets, achieving $1.58\times$ inference throughput via fully cached, batched execution. Additional experiments with an alternative backbone and an English benchmark confirm this robust quality-latency behavior, while evaluation on real ASR transcripts yields a 12.1\% relative reduction in word error rate. Our code is available at this https URL</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: CurveK: Throughput-Curve Estimation for Batched Speculative Decoding</h3>
+<ul>
+<li><strong>Authors: </strong>Guanghui Wang, Ting Ma, Zhiyong Yang, Zitai Wang, Meizhen Liu, Jinfeng Li, Longtao Huang, Hui Xue, Haiwen Hong, Qianqian Xu, Qingming Huang</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05252">https://arxiv.org/abs/2612.05252</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05252">https://arxiv.org/pdf/2612.05252</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05252]] CurveK: Throughput-Curve Estimation for Batched Speculative Decoding(https://arxiv.org/abs/2612.05252)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>Speculative decoding accelerates large language model inference by drafting multiple tokens and verifying them simultaneously, but its efficiency critically depends on selecting an appropriate draft length $k$. This choice is particularly challenging in batched serving environments, where diverse requests share a common draft length but exhibit different acceptance patterns. Existing methods dynamically adjust $k$ using arm-level rewards, draft-side statistics, or acceptance estimates. However, we theoretically show that these signals remain coarse: they do not directly represent how acceptance changes across draft positions in the current batch. This position-specific view defines a throughput curve over candidate draft lengths, whose maximum gives the draft length selected by our objective. Motivated by this insight, we formulate dynamic draft-length selection as estimating the batch throughput curve and choosing its peak. We propose CurveK, a lightweight and easy-to-implement method that estimates this curve from accepted-token depths already returned by the verifier. Importantly, CurveK requires neither additional training nor changes to the verification process. Experiments with 8B and 70B models in vLLM show throughput improvements over baselines across diverse workloads, including mixed-workload settings. Ablation studies validate the design of CurveK, and further analysis shows that its curve estimates consistently select high-throughput draft lengths.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Perdura: The Model Decides, the Runtime Keeps State</h3>
+<ul>
+<li><strong>Authors: </strong>Haoyu Wang, Zhen Wang, Zhiyu Yang, Hanqing Wang, Kaichen Huang, Shuo Wang, Bo An</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI, cs.SE</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05288">https://arxiv.org/abs/2612.05288</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05288">https://arxiv.org/pdf/2612.05288</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05288]] Perdura: The Model Decides, the Runtime Keeps State(https://arxiv.org/abs/2612.05288)</code><input type="text"></li>
+<li><strong>Keywords: </strong>agent</a></li>
+<li><strong>Abstract: </strong>Language-model agents work inside a harness, the loop that builds the model's context and executes its actions. As models grow stronger, how much should the harness still do? Today it keeps a transcript, a record of what happened, and leaves the model to work out at every step what holds now. We argue for a division of labor: the model decides, and the harness keeps the state of the task. The division holds for any task when actions are code, as in CodeAct: the state they create is the state of a running program. Perdura is a CodeAct harness whose runtime keeps this state and shows the model a projection of it. Against four widely used harnesses, Perdura lies on the score-cost Pareto frontier in seven of eight model-benchmark settings. Without its state mechanisms, a strong model holds its score within run-to-run variation at 11-38% higher cost, and a runtime killed mid-task resumes from its stored state.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: CETaD: Contradiction Extraction from Textual Data using Siamese Network Embeddings</h3>
+<ul>
+<li><strong>Authors: </strong>Amirhossein Derakhshan, Hossein Rahmani</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05348">https://arxiv.org/abs/2612.05348</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05348">https://arxiv.org/pdf/2612.05348</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05348]] CETaD: Contradiction Extraction from Textual Data using Siamese Network Embeddings(https://arxiv.org/abs/2612.05348)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Contradiction extraction from textual data has important applications in fake news detection, rumor identification in social media, and verification of factual claims in scientific texts. Although contradiction detection between two sentences has been studied as a subfield of Natural Language Inference (NLI), and various models have been developed, applying these models to extract contradictory sentence pairs from large text corpora remains unexplored. In this paper, we propose CETaD, a method which first trains a siamese network on NLI datasets. Secondly, the trained Siamese network is used to embed the sentences of the target corpus. Finally, by selecting a set of representative points in the embedding space and comparing sentence embeddings with these representative points, contradictory sentence pairs are efficiently extracted. Numerical results show that the pairs retrieved by CETaD are contradictory with a probability of over 85%. Furthermore, a more rigorous evaluation of CETaD was conducted by constructing a dedicated corpus using fact-checking datasets. To assess its performance in real-world applications, CETaD was applied to abstracts of medical research papers from PubMed. In addition to extracting contradictory sentence pairs in this domain, the retrieved sentences were further evaluated using a large language model.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: SemCDCL: Conflict-Driven Semantic Backjumping for Efficient Language Model Reasoning</h3>
+<ul>
+<li><strong>Authors: </strong>Jia Song, Chaoyang Zhang, Wei Liu, Xiang Li, Lei Wang</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05374">https://arxiv.org/abs/2612.05374</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05374">https://arxiv.org/pdf/2612.05374</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05374]] SemCDCL: Conflict-Driven Semantic Backjumping for Efficient Language Model Reasoning(https://arxiv.org/abs/2612.05374)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Test-time reasoning methods usually repair a failed language-model trace by restarting, resampling its last step, or expanding a search tree. These strategies discard a useful signal: a verifier's failure often implicates a small, non-local subset of earlier decisions. We introduce SemCDCL, a model-agnostic inference algorithm that treats reasoning as dependency-aware search. Each generated step declares the prior claims on which it depends. When verification fails, SemCDCL extracts a minimized conflict set, learns a nogood that blocks semantically equivalent combinations of claims, and backjumps to the most recent implicated decision. Conservative semantic matching makes nogoods reusable without assuming exact string identity. We give sufficient conditions for safe pruning and completeness relative to a finite abstract search space. In a controlled study with matched proposal order, SemCDCL reduces decision expansions by up to 3.12$\times$ over chronological repair, and the gain grows with dependency span. On four reasoning benchmarks, where all methods traverse the same candidate lattice, SemCDCL reaches 63.8% mean accuracy with 14.8% fewer generated tokens than chronological repair (63.4%), while keeping unsafe pruning below 1%. These results suggest that verifier feedback should be used not only to score traces, but also to learn which combinations of decisions must not be revisited.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Privacy-Preserving Classification of German Thoracic CT Reports Under Resource Constraints Using Large Language Models and Fine-Tuned Encoders</h3>
+<ul>
+<li><strong>Authors: </strong>Franziska Weber, Tri-Thien Nguyen, Nadine Bayerl, Johanna P. Müller, Siming Bayer, Andreas Maier, Bernhard Kainz, Matthias S. May, Michael Uder, Niklas A. Lackner</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI, cs.LG</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05382">https://arxiv.org/abs/2612.05382</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05382">https://arxiv.org/pdf/2612.05382</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05382]] Privacy-Preserving Classification of German Thoracic CT Reports Under Resource Constraints Using Large Language Models and Fine-Tuned Encoders(https://arxiv.org/abs/2612.05382)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, gpt, llm, prompt</a></li>
+<li><strong>Abstract: </strong>Purpose: To evaluate local large language models (LLMs) and ModernBERT variants for privacy-preserving retrospective curation of thoracic computed tomography (CT) report datasets in a resource-constrained hospital setting, using a radiologist-defined report-section-based proxy for the actionability of findings. Materials and Methods: In this retrospective study, German adult thoracic CT reports from 2020 to 2025 were used to create patient-disjoint subsets for model development (n = 1000), internal in-distribution (n = 800), and temporal holdout testing (n = 200). External testing used English CT-RATE reports (n = 1000). Reports were manually labeled as normal, findings-level abnormal, or impression-level abnormal, corresponding to no current lung abnormality, a current lung abnormality mentioned only in the findings, or a current lung abnormality mentioned in the impressions. Fine-tuned ModernBERT models, CPU-based small LLMs, and GPU-based large LLMs were evaluated across model variants, prompting strategies, and original German versus English-translated internal reports. The best configuration per model category by macro F1 was evaluated on the test sets using class-wise F1, macro F1, accuracy, and output-format failure rate. Paired bootstrap testing with 10 000 iterations compared macro F1 between final model configurations. Results: GPT-OSS 120B with rule-guided prompting achieved the highest macro F1 on the internal in-distribution (0.96), temporal holdout (0.99), and external (0.98) test sets, significantly outperforming the second-best model. BioClinical-ModernBERT-base achieved macro F1 0.92, 0.93, and 0.51, and Llama 3.1 8B with two-step prompting 0.70, 0.75, and 0.77. Conclusion: GPT-OSS 120B performed best and most robust, while BioClinical-ModernBERT-base provided a fast CPU-feasible option for internal retrospective dataset curation.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech</h3>
+<ul>
+<li><strong>Authors: </strong>Bagzhan Karl</a></li>
+<li><strong>Subjects: </strong>cs.CL, eess.AS</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05410">https://arxiv.org/abs/2612.05410</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05410">https://arxiv.org/pdf/2612.05410</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05410]] Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech(https://arxiv.org/abs/2612.05410)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, prompt</a></li>
+<li><strong>Abstract: </strong>Most text-to-speech systems are trained on read speech and sound like it: even, clean and a little too perfect. People talking to each other pause, hesitate, speed up and change pitch, and these habits are learned most easily from conversation, which rarely comes with transcripts. We present Caesura, an English text-to-speech model built in two stages. First, a 515M speech language model is pretrained without any text on about 96k hours of conversational speech, as Mimi codec tokens. Second, the same model is taught to read: the script, a voice prompt and an optional turn of the other speaker are placed before the target speech in one sequence, and the model is fine-tuned on 7,053 hours of transcribed speech. New inputs start at zero, so fine-tuning begins exactly from the pretrained model. With equal reading budgets, starting from the pretrained model gives a validation loss 0.19 nats lower on the first codebook and 0.86 nats lower on the acoustic codebooks than starting from scratch, and predicted naturalness (UTMOS) 0.9 higher, although single takes are not read more accurately. We find that text normalisation, not phoneme input or model changes, fixes most reading errors on hard words; that the model reads with a tempo close to real speech and adds fillers on its own; and that the voice prompt is used strongly while the other speaker's turn is hardly used, so the reply does not yet take its manner from it. A manner level from calm to lively, with guidance at inference, sets how many fillers the model adds. On a 30-text comparison set, with the best of five takes chosen by a different recogniser than the scoring one and no manner level, Caesura reaches a word error rate of 0.016 (0.025 with a single take), against 0.014 and 0.002 for single takes of two commercial systems, at the same speaking rate. Code and weights are released under Apache-2.0.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks</h3>
+<ul>
+<li><strong>Authors: </strong>Jingcheng Liang, Seungyeon Jwa, Zhecheng Sheng, Shuyu Gan, Dongyeop Kang</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05418">https://arxiv.org/abs/2612.05418</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05418">https://arxiv.org/pdf/2612.05418</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05418]] Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks(https://arxiv.org/abs/2612.05418)</code><input type="text"></li>
+<li><strong>Keywords: </strong>llm</a></li>
+<li><strong>Abstract: </strong>LLM-driven evolutionary search has achieved substantial progress on open-ended tasks with computable objectives. For non-verifiable open-ended tasks, however, solution quality cannot be measured directly, motivating the use of natural-language rubrics for evaluation. Defining an adequate rubric before search begins is difficult, as task descriptions may leave important quality dimensions unspecified. Even an initially useful rubric may lose discriminative power as the population improves: candidates can satisfy its criteria similarly well while still differing meaningfully in quality, a problem we refer to as the rubric ceiling. We introduce BISCUIT, a bilevel framework that co-evolves candidate solutions and their evaluation rubric. The search optimizes solutions under the current rubric. At fixed intervals, a proposer analyzes patterns in the scored population to locate criteria that have become uninformative, and an independent judge screens proposed modifications against external domain references, adopting revisions that maintain or improve rubric quality. The revised rubric then guides the next phase of search. We evaluate BISCUIT on 60 tasks from five benchmarks spanning professional writing, healthcare, legal practice, and financial analysis. Across two backbone models, BISCUIT achieves the highest average official score, outperforming the strongest evolutionary baseline by 3.4 and 3.1 points. The advantage persists at equal budget.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling</h3>
+<ul>
+<li><strong>Authors: </strong>Jiaquan Zhang, Yunbo Long, Pengze Li, Zihang Zeng, Xi Chen</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05460">https://arxiv.org/abs/2612.05460</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05460">https://arxiv.org/pdf/2612.05460</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05460]] Solving One Problem with Another: Linear-Cost Diffusion for Long-Context Language Modeling(https://arxiv.org/abs/2612.05460)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Long-context generation must integrate distant evidence while controlling the cost of repeated token prediction. We present LaLanD (Linear Attention Language Diffusion), which combines absorbing-mask diffusion with bidirectional RWKV-7 recurrence. Each round predicts unresolved tokens from the observed context and previously revealed answer tokens. Independently parameterized forward and reverse RWKV-7 streams are combined by a token- and feature-dependent gate. Noise-level modulation conditions the fused representation on the denoising stage. This design integrates visible evidence from both directions within each pass, while the evolving answer canvas supplies updated conditioning across rounds. LaLanD 1.3B, trained from scratch on 120B DCLM tokens, achieves lower masked-diffusion perplexity estimates on five of seven test corpora than published full-attention MDLM and DiffuMamba results at the same DCLM token budget. Its six-task zero-shot accuracy reaches 40.11%, competitive with the 7.2B RWKV-pretrained B$^3$D-RWKV and above DiffuMamba. LaLanD also leads DiffuMamba on 14 of 16 LongBench-derived tasks, including all seven reading tasks, and preserves a 64K-to-1K relative perplexity of 0.901 versus 21.720. With fixed-size recurrent states, its $K$ full-canvas denoising rounds require $O(K(H+N))$ sequence-mixing operations.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Learning to Understand In-Group Language through Simulation</h3>
+<ul>
+<li><strong>Authors: </strong>Ne Luo, Lea Frermann, Feng Liu, Christine de Kock</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05492">https://arxiv.org/abs/2612.05492</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05492">https://arxiv.org/pdf/2612.05492</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05492]] Learning to Understand In-Group Language through Simulation(https://arxiv.org/abs/2612.05492)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>Community-specific (or in-group) language remains challenging for large language models (LLMs) to understand, as annotated data is scarce and such expressions are underrepresented in both models' training data and the broader population of language. This narrows the utility of LLMs, particularly in the fragmented and dynamic world of online communication. In this work, we explore whether training on simulated lexical innovations can improve LLMs' understanding of in-group language. We investigate two simulation methods, namely, instruction-based simulation and language game-based simulation, to synthesise community-specific lexical innovations with LLMs, and use the simulated data for fine-tuning. Using data from a real-world in-group language glossary, we evaluate the models in two meaning inference tasks: explanation generation and word sense disambiguation. Experimental results suggest that fine-tuning LLMs on simulated data improves model performance in these tasks. Our findings indicate that simulation-based learning serves as a promising approach in a domain where data is scarce and expensive.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training</h3>
+<ul>
+<li><strong>Authors: </strong>Manh Quy Nguyen, Ngoc Dung Nguyen, Dinh Hoan Trinh, Manh Quan Tran, Hoang Hung Nguyen, Xuan Duy Ta, Quang Huy Phung, Hoang Hiep Lai, Minh Duc Truong, Ngoc Mai Thieu, Ha Dinh, Duy Tung Doan, Xuan Tuyen Dinh, Tien Dung Vu, Evan Acharya, Van Le, Rakesh Paul, Quan Tran Minh, Que Nguyen, Vu Tong, Thanh Do, Utkarsh Vaidya, Ha Nguyen, Raunak Kalani, Thuc Vu, Ngoc Hoang Nguyen, Viet Hoang Nguyen, Huyen Do, Shyamala Prayaga, Khac-Hoai Nam Bui</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05507">https://arxiv.org/abs/2612.05507</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05507">https://arxiv.org/pdf/2612.05507</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05507]] VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training(https://arxiv.org/abs/2612.05507)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, agent</a></li>
+<li><strong>Abstract: </strong>Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model. Rather than adapting an already aligned model, VAI-1.3 rebuilds an end-to-end adaptation and post-training pipeline: continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD) with GRPO-based alignment, drawing on a Vietnamese data ecosystem providing more than 80B Vietnamese token exposures across the training stages. CPT builds Vietnamese knowledge while limiting catastrophic forgetting; SFT develops instruction following, long-context, and tool-use skills; RLVR improves reasoning and task completion; and OPD transfers behaviors from stronger teachers while aligning the model to Vietnamese deployment. We subsequently recalibrate the multi-token prediction head to speed up speculative decoding. Compared with the Nemotron 3 Super instruction-tuned model, VAI-1.3 improves VMLU from 76.56 to 85.47 and Vi-Safety from 81.54 to 97.99 while retaining strong general performance, including 93.33 on AIME and 78.00 on Tau2-Airline. On our Vietnamese Legal Harness Benchmark, the final checkpoint reaches 88.78 document recall, beating the larger DeepSeek-V4-Flash (87.19) and the RLVR checkpoint (80.15), while the RLVR checkpoint achieves the best Combined F1 (66.25). These results show a practical path to frontier-scale sovereign LLMs through capability-preserving language adaptation.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium</h3>
+<ul>
+<li><strong>Authors: </strong>Zhangming Niu, Li Fu, Xianglu Xiao, Wenfan Wu, Shenglong Deng, Ruixue Ai, Xiaofeng Wang, Xinyue Zhang, Jieen Deng, Nan Yang, Yingying Fang, Lingkang Kong, Yehani Wedatilake, Geir Selbaek, Leiv Otto Watne, David C. Rubinsztein, Evandro Fei Fang, Guang Yang</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05509">https://arxiv.org/abs/2612.05509</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05509">https://arxiv.org/pdf/2612.05509</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05509]] PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium(https://arxiv.org/abs/2612.05509)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, gpt, llm, retrieval-augmented generation</a></li>
+<li><strong>Abstract: </strong>Large language models (LLMs) show promise for biomedical discovery but can generate plausible yet factually incorrect outputs, limiting their use in evidence-intensive biomedical research. Here, we develop PharmkGPT, a knowledge graph (KG)-enhanced retrieval-augmented generation (RAG) framework for complex disease research. We validate PharmkGPT using Alzheimer's disease and delirium, conditions with overlapping clinical presentations but distinct pathological mechanisms that require synthesis of fragmented biomedical literature. We constructed domain-specific KGs from 284,698 PubMed abstracts, comprising 61,356 entities and 1,424,760 relationships, and an expert-reviewed benchmark of 1,045 questions spanning five biological domains. On a curated retrieval corpus of 5,059 abstracts, PharmkGPT achieved 95.62% accuracy, exceeding the strongest evaluated RAG baseline, HippoRAG2 (88.38%), by 7.23 percentage points and the best locally deployed LLM, Gemma3-27B (81.91%), by 13.70 percentage points. Exact-source Recall@10 reached 97.13%. On the independently developed PubMedQA PQA-L subset, PharmkGPT-retrieved evidence increased accuracy from 14.4% under closed-book generation to 54.0% using the same generator, with exact-source Recall@10 of 88.2%. A candidate-gene case study illustrated literature-supported evidence synthesis from proteomics-derived gene lists. These results support PharmkGPT as an evidence-grounded framework for biomedical literature exploration and question answering.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries</h3>
+<ul>
+<li><strong>Authors: </strong>Haoyue Zhang, Zeyu Liu, Jinghe Zhao, Hualei Zhang, Jie Zhang, Song Guo</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05645">https://arxiv.org/abs/2612.05645</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05645">https://arxiv.org/pdf/2612.05645</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05645]] E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries(https://arxiv.org/abs/2612.05645)</code><input type="text"></li>
+<li><strong>Keywords: </strong>llm, agent</a></li>
+<li><strong>Abstract: </strong>Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks, ignoring cross-turn semantic dependencies and leading to severe redundancy and fragmentation. To address these issues, we propose \textbf{E2Mem}, an efficient evolution paradigm for agentic memory via \textit{Reasoning within Semantic Boundaries}. E2Mem redefines the basic memory unit from isolated chunks to segments partitioned by semantic boundaries, ensuring semantic continuity and preserving information integrity during memory construction. Building upon these semantic boundaries, we introduce a reasoning-driven memory construction mechanism that empowers agents to autonomously explore optimal memory construction strategies, replacing rigid pre-defined constraints. Finally, reinforcement learning (RL) is integrated to enhance the agent's memory refinement capabilities. Experimental results on the LongMemEval benchmark demonstrate that E2Mem achieves a 2.7$\times$ context compression ratio, substantially reducing memory cost while still outperforming strong baselines in accuracy (i.e., 4.1\%$\sim$47.0\% gains).</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt</h3>
+<ul>
+<li><strong>Authors: </strong>David Hartmann, Hadi Asghari, Bettina Berendt, Arman Noroozian</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05667">https://arxiv.org/abs/2612.05667</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05667">https://arxiv.org/pdf/2612.05667</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05667]] A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt(https://arxiv.org/abs/2612.05667)</code><input type="text"></li>
+<li><strong>Keywords: </strong>prompt, chat, agent</a></li>
+<li><strong>Abstract: </strong>Generative AI chatbot services increasingly answer user prompts by retrieving and synthesising web content, intensifying tensions over the bots that scour the open web. In the absence of other low-barrier technical solutions, the Robots Exclusion Protocol (this http URL) remains the primary way for web publishers to grant or deny bots access to their content. This voluntary consent system is in crisis, yet prior evidence is largely observational, and to our knowledge no controlled audit of GenAI chatbot services' compliance exists. Moreover, providers now run separate pipelines for training data collection, search indexing, and prompt-time retrieval, so honouring a consent signal in one pipeline need not carry over to another. We ran a controlled honeypot audit of six chatbot services: we published 24 synthetic researcher profiles, each under one of four consent-signal settings, probed them daily through provider APIs for 120 days, and compared the responses with our server logs. Chatbot services do not all behave alike. Four of six providers largely honour consent signals present at publication, and when a restriction is lifted, several resume retrieval within days. One provider kept returning restricted content regardless. When consent is withdrawn, however, a case prior research has left unexplored, retrieval of already indexed content changes very little. Our server logs explain why: the agents that read the directive are often not the ones that fetch content to answer prompts. Consent can thus be given but not effectively withdrawn. We argue that this asymmetry matters for fairness and AI governance, as it places the burden of consent on content producers, who have the least technical leverage. We contribute a reusable honeypot method for auditing inference-time compliance.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training</h3>
+<ul>
+<li><strong>Authors: </strong>Hsiao-Ying Huang, Abdelrahman Mohamed, Hung-yi Lee</a></li>
+<li><strong>Subjects: </strong>cs.CL, eess.AS</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05670">https://arxiv.org/abs/2612.05670</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05670">https://arxiv.org/pdf/2612.05670</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05670]] Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training(https://arxiv.org/abs/2612.05670)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, prompt</a></li>
+<li><strong>Abstract: </strong>Spoken language models (SLMs) struggle to produce paralinguistically appropriate responses in speech-to-speech interaction, but the source of these failures remains unclear. We examine three functional requirements in response generation --- perception, decision, and realization --- and find that paralinguistic attributes are linearly decodable from hidden states, but do not consistently guide appropriate response decisions. The Behavior-Warning prompting improves response content more than delivery, while attribute-related separation regarding speech realization diminishes toward the final speech-generation layers and is not reliably strengthened by prompting. We therefore propose Warning-Elicited Direct Preference Optimization, which uses the SLM's own guideline-elicited responses as preference supervision, enabling paralinguistic-aware single-pass generation without extra guidance. Our best variant improves overall win-rates against a fixed reference from 37.0% to 58.1% on SpeechParaling-Bench and from 33.2% to 53.6% on EchoMind, also surpassing its source two-pass prompting condition. Training further improves paralinguistic alignment and late-layer speech-channel separation while preserving general capability on VoiceBench.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets</h3>
+<ul>
+<li><strong>Authors: </strong>Xinxin Zhang, Pu Zhao, Cheng Ji, Chao Wu</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05672">https://arxiv.org/abs/2612.05672</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05672">https://arxiv.org/pdf/2612.05672</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05672]] Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets(https://arxiv.org/abs/2612.05672)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>With the widespread deployment of large language models (LLMs) in long-sequence generation, the core optimization objective is shifting from solely improving model quality to balancing generation performance with autoregressive decoding efficiency. Existing self-speculative decoding methods address this challenge by reusing the target model as its own drafter; however, most designs rely on coarse-grained depth or module shortcuts, leaving substantial fine-grained computational redundancy on the draft side underutilized. To this end, we propose training-free bi-grained self-speculative decoding(Bi-SSD), a framework that achieves fine-grained optimization of draft-side computation by searching for verifier-aligned draft subnets within the unchanged target model. Specifically, we first perform analysis at both the block level and the MLP channel level to evaluate their impact on verifier acceptance rate and actual inference latency, based on which we construct draft subnets. Bi-SSD then jointly searches and materializes candidate draft subnets, determines whether to enable compensation based on validation set performance, and selects effective subnets according to the actual acceptance rate and inference speed observed during draft-verification processes. Finally, we introduce probe aware dynamic routing (PADR), which adaptively selects among candidate dynamic draft subnets, and integrates it with exact batched verification to improve inference throughput while preserving the output distribution of the target model. Experimental results demonstrate that Bi-SSD effectively reduces redundant computation on the draft side and improves practical inference throughput, achieving exact verification with the full target model without requiring additional training or introducing an independent draft model.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Guará 0.8B: A Small Language Model for Brazilian Contexts</h3>
+<ul>
+<li><strong>Authors: </strong>Wandemberg Gibaut, Pedro Augusto Luiz</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05680">https://arxiv.org/abs/2612.05680</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05680">https://arxiv.org/pdf/2612.05680</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05680]] Guará 0.8B: A Small Language Model for Brazilian Contexts(https://arxiv.org/abs/2612.05680)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>We present Guará 0.8B, a small language model for Brazilian contexts obtained through continued pretraining and instruction tuning of Qwen3.5 0.8B Base. Its recipe combines a configured 50-million-token Aurora-PT adaptation stage with one billion serialized instruction tokens, balancing general assistance, reasoning, code, tool-oriented interaction, retrieval, structured output, and Brazilian examination contexts. The resulting text model contains 752 million parameters. We compare it with five compact instruction models using nine Portuguese-harness tasks and 44 tasks from a modified PoETa V2 execution, auditing 318 model-task artifacts. Guará achieves the highest observed ENEM and OAB accuracy and HateBR macro-F1 in the Portuguese harness among these comparators; documented examination-source overlap prevents interpreting the ENEM and OAB results as evidence of generalization to unseen questions. Modified-PoETa results extend the profile to code descriptions, reasoning, and proverbs. We document completed task coverage, dataset substitutions, output-scoring sensitivity, and corrected similarity scoring rather than treating the execution as an official leaderboard result. All six models use the modified PoETa protocol. The study presents a reproducible compact-model recipe and a task-dependent evaluation profile; documented examination-source overlap, absent ablations, and protocol differences limit causal and generalization claims.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: SensiDiff: Distilling Structured Text Comparison into Encoder Models</h3>
+<ul>
+<li><strong>Authors: </strong>Jannis Vamvas, Michelle Wastl, Rico Sennrich</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05725">https://arxiv.org/abs/2612.05725</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05725">https://arxiv.org/pdf/2612.05725</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05725]] SensiDiff: Distilling Structured Text Comparison into Encoder Models(https://arxiv.org/abs/2612.05725)</code><input type="text"></li>
+<li><strong>Keywords: </strong>llm</a></li>
+<li><strong>Abstract: </strong>Recent LLMs can compare and annotate different language versions of a text with high accuracy -- our evaluation shows that they can predict a diff-like data structure that visualizes differences between cross-lingual text versions. However, this process is too slow for real-time applications, which motivates distillation into a more efficient architecture. This paper presents a family of encoder models trained on LLM-annotated sentence pairs between English and 42 other languages. We first distill these annotations into the encoder, then fine-tune on in-domain labels. Experiments on two text domains show that this two-stage training improves downstream accuracy and enables cross-lingual transfer. Overall, the best encoder model reaches 86%-96% of the LLM teacher's accuracy. However, transfer between domains remains a challenge for encoder models.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Enhanced Two-Phase Membership Inference Attacks on Large Language Models</h3>
+<ul>
+<li><strong>Authors: </strong>Ahmad Mohammadi, Ivan Habernal</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.CR</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05728">https://arxiv.org/abs/2612.05728</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05728">https://arxiv.org/pdf/2612.05728</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05728]] Enhanced Two-Phase Membership Inference Attacks on Large Language Models(https://arxiv.org/abs/2612.05728)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm</a></li>
+<li><strong>Abstract: </strong>Membership inference attacks (MIAs) on large language models (LLMs) compromise privacy by identifying whether a specific data sample was included in the model's training dataset, exploiting the empirical observation that LLMs remember the data they were trained on. The goal of MIA is to detect a signal during the inference phase that indicates whether the data were memorized. However, existing research doubts that MIA works reliably on LLMs, and if so, it requires a large number of documents. In this work, we address two open questions. First, by proposing ETP-MIA which significantly outperforms the existing state of the art, we demonstrate that the MIA works on LLMs even on short lengths of target text. Second, we test ETP-MIA in a challenging real-world scenario by auditing LLaMA3-70B for the use of copyrighted books. We identify several books whose memorization signals are consistent with membership in the pre-training data, and we show with additional control experiments that these signals cannot be explained by the age of the text or other properties unrelated to membership, offering a valuable method for real-world privacy auditing.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages</h3>
+<ul>
+<li><strong>Authors: </strong>Yuxiang Wei, Sherry Ruan, Liwei Jiang, Qizhen Lan, Jonas Mueller</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.MA</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05742">https://arxiv.org/abs/2612.05742</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05742">https://arxiv.org/pdf/2612.05742</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05742]] Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages(https://arxiv.org/abs/2612.05742)</code><input type="text"></li>
+<li><strong>Keywords: </strong>llm</a></li>
+<li><strong>Abstract: </strong>Peer review committees rely on independent reviewers to catch different weaknesses and correct one another. We test whether this holds for panels of up to eight LLM reviewers from different model families. Across 1,404 submissions to six machine learning conferences (2021-2025), we compare against recorded human judgments from four stages: independent review, rebuttal, discussion, and area chair decision. Individual LLM scores agree with human reviewers as well as other humans, with Kimi K3 the strongest. Surprisingly, eight LLMs score papers only as well as 2.4-3.0 human reviewers: even pooled, they miss 33-47% of human-raised weaknesses, and their scoring errors are two to four times as correlated as human reviewers'. Through rebuttal, discussion, and the area chair's decision, the reviewers move together and their shared errors persist. We test six remedies, such as diversifying models, highlighting missed weaknesses, and discouraging conformity. None restores independent judgment while improving panel scoring. While current AI paper reviews are useful for surfacing concerns, we caution against relying on full-cycle LLM panel review to score papers without a human in the loop. We release our review traces, code, and human annotations of the weaknesses LLM reviews miss.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: VALAA: Learning When to Trust Annotations in LLM-based Active Learning for Information Extraction</h3>
+<ul>
+<li><strong>Authors: </strong>Salim Abdou Daoura, Sondes Bannour Souihi, Romaric Besançon, Olivier Ferret</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05780">https://arxiv.org/abs/2612.05780</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05780">https://arxiv.org/pdf/2612.05780</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05780]] VALAA: Learning When to Trust Annotations in LLM-based Active Learning for Information Extraction(https://arxiv.org/abs/2612.05780)</code><input type="text"></li>
+<li><strong>Keywords: </strong>llm</a></li>
+<li><strong>Abstract: </strong>Collecting high-quality labeled data remains a major bottleneck in training supervised NLP models. LLM-based Active Learning (AL) offers a promising approach to this problem by reducing the need for human annotation. However, noisy labels generated by LLMs often limit performance gains, particularly on challenging tasks such as sequence labeling. To address this issue, we introduce VALAA, a novel framework that helps select informative and reliable annotations and mitigate label noise. We further propose an in-depth analysis of the noise introduced by LLM annotations and show that VALAA effectively reduces the different types of noise. We demonstrate that our framework outperforms previous LLM-based AL frameworks with a large-scale evaluation across two information extraction tasks, Named Entity Recognition and Event Detection, on four datasets and for three open-weight LLMs.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Words or Contexts? What Word-Level Labels Built from Surprisal Trajectories Measure</h3>
+<ul>
+<li><strong>Authors: </strong>Nazanin Shafiabadi, Guillaume Wisniewski</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05791">https://arxiv.org/abs/2612.05791</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05791">https://arxiv.org/pdf/2612.05791</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05791]] Words or Contexts? What Word-Level Labels Built from Surprisal Trajectories Measure(https://arxiv.org/abs/2612.05791)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Studies of how language models learn words often follow the surprisal of individual words across training and summarise each trajectory by a slope, a final level or a category. We show that such summaries often reflect the contexts sampled for a word more than the word itself. Most words are rare, so their means rest on few contexts and separate words poorly; once surprisal is split into a word-specific and a context-specific term, its measured trend owes little to the first; and in a published set of word categories, nearly all the words placed in atypical categories rest on fewer than five contexts, and they change when the mask positions are drawn again. We recommend reporting, before interpreting differences between words, the between-word reliability of a summary, its word-specific and context-specific terms separately and, for categorical labels, their agreement across independent draws of contexts.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Vocabulary Adaptation for Modeling Cross-Lingual Transfer in Second Language Models</h3>
+<ul>
+<li><strong>Authors: </strong>Zhuojing Huang, Miyu Oba, Lisa Beinborn</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05816">https://arxiv.org/abs/2612.05816</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05816">https://arxiv.org/pdf/2612.05816</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05816]] Vocabulary Adaptation for Modeling Cross-Lingual Transfer in Second Language Models(https://arxiv.org/abs/2612.05816)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>A central phenomenon in second language acquisition is cross-lingual transfer: knowledge from a learner's first language (L1) influences their acquisition and online processing of a second language (L2). Transfer effects are particularly noticeable on the lexical level. However, current approaches to modeling second language acquisition typically treat vocabulary construction as a default design rather than a factor that actively shapes cross-lingual transfer. In this work, we compare different conditions for introducing L2 vocabulary into the existing L1 representation space. We evaluate their impact on both the morphosyntactic proficiency of L2 models and the extent to which model surprisal predicts eye-tracking measures from human L2 readers. While previous work commonly adopts a shared bilingual vocabulary before L1 training, we show that introducing the bilingual vocabulary after L1 acquisition is crucial for capturing cross-lingual transfer and provides a better account of variation in human L2 reading behavior.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B</h3>
+<ul>
+<li><strong>Authors: </strong>Theodore O. Cochran</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.LG</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.05890">https://arxiv.org/abs/2612.05890</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.05890">https://arxiv.org/pdf/2612.05890</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.05890]] How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B(https://arxiv.org/abs/2612.05890)</code><input type="text"></li>
+<li><strong>Keywords: </strong>gpt</a></li>
+<li><strong>Abstract: </strong>MIT CSAIL researchers reported in November 2026 that GPT-6 Astra, editing 131,072 weights of the small reasoning model Qwen3.5-0.8B without training, raised its MATH-500 accuracy from 7.9 to 48.1 percent in thinking mode. The authors attribute the gain to repairing reasoning loops. Their evaluation did not report the model with thinking off, which is its default mode. We preregistered and ran that comparison. Both of the authors' thinking-on scores reproduced. Under the model card's non-thinking benchmark configuration, the unedited model reached 43.4 percent, recovering 82 percent of the accuracy gap between the unedited and edited thinking-on configurations. The edited thinking-on configuration kept a 7.85-point advantage over it, beyond the preregistered 5-point margin, while generating 5.9 times as many tokens per answer. With thinking off, edited and unedited models were statistically equivalent within that margin. On MATH-500, the edit's measured benefit is concentrated in the tested thinking-enabled configuration. Most of the reported improvement can be approached without modifying weights, by a change of inference configuration.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Towards Training Your Language Flow Model from Scratch</h3>
+<ul>
+<li><strong>Authors: </strong>Adnen Abdessaied, Ravichandra Addanki, Axel Sauer, Dustin Podell, Robin Rombach</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06003">https://arxiv.org/abs/2612.06003</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06003">https://arxiv.org/pdf/2612.06003</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06003]] Towards Training Your Language Flow Model from Scratch(https://arxiv.org/abs/2612.06003)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models</h3>
+<ul>
+<li><strong>Authors: </strong>Yonghua Huang, Ercong Nie, Hong Jiang, Wolfram Hinzen, Rui He</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06063">https://arxiv.org/abs/2612.06063</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06063">https://arxiv.org/pdf/2612.06063</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06063]] Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models(https://arxiv.org/abs/2612.06063)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, prompt</a></li>
+<li><strong>Abstract: </strong>Speech and language provide scalable, non-invasive signals of cognitive change across the Alzheimer's disease (AD) continuum, but how such information is best represented computationally in multilingual settings remains unclear. We pooled 1,019 picture-description transcripts in English, Chinese, and Greek and compared three approaches for three-group classification of healthy controls (HC), mild cognitive impairment (MCI), and probable AD (pAD): a feature-based machine-learning pipeline combining lexical-morphosyntactic, semantic, and LLM-as-a-judge discourse features; conventional fine-tuning of multilingual pretrained language models; and prompt-based fine-tuning. The feature-based model using all feature families achieved a macro-F1 of 0.568. The highest observed scores for vanilla and prompt-based fine-tuning were 0.700 (XLM-RoBERTa-base) and 0.705 (multilingual BERT), respectively. The 0.005 difference is descriptive. The findings characterize prediction within a pooled multilingual benchmark. Exploratory analyses showed that feature associations and held-out-language performance varied across languages and corpora.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Emergent Symbols or Reasoning Shortcuts?</h3>
+<ul>
+<li><strong>Authors: </strong>Xin Zhang, Victor S. Sheng</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.LG</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06114">https://arxiv.org/abs/2612.06114</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06114">https://arxiv.org/pdf/2612.06114</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06114]] Emergent Symbols or Reasoning Shortcuts?(https://arxiv.org/abs/2612.06114)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, prompt</a></li>
+<li><strong>Abstract: </strong>Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task. A model continues "cat dog cat sun moon" with "sun" and "cat dog dog sun moon" with "moon". Internally, a variable recording whether each token is A or B in an ABA or ABB pattern is considered an emergent symbol. It is unclear whether the network reads the role from the pattern or from the token itself, the latter being a known reasoning shortcut in neuro-symbolic learning. We prove when the training data cannot distinguish between these two approaches, for example, when "cat" and "sun" always appear as A, and "dog" and "moon" always appear as B. Even the common test of swapping all token roles can be fooled by a false solution. Semantic loss, fixed symbolic programs, and training with swapped internal states cannot completely eliminate these solutions, but adding training prompts with various role swaps or using an architecture that only considers which tokens are equal can eliminate them. In experiments with fixed roles and a large vocabulary, a 6-layer transformer trained from scratch initially reads the pattern, then, while maintaining training accuracy, switches to remembering the role of each token. This demonstrates the known transience of in-context learning, while standard interventions on this variable remain successful. With the same training amount, 12-layer transformers mostly keep reading the pattern. Pre-trained Gemma 2 and Llama 3.1 still read the pattern after fine-tuning with fixed roles.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: NetHack+: A Configurable Environment for Long-Horizon Agent Research</h3>
+<ul>
+<li><strong>Authors: </strong>Jonathan Liu, Alex L. Zhang, Seth Karten</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06161">https://arxiv.org/abs/2612.06161</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06161">https://arxiv.org/pdf/2612.06161</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06161]] NetHack+: A Configurable Environment for Long-Horizon Agent Research(https://arxiv.org/abs/2612.06161)</code><input type="text"></li>
+<li><strong>Keywords: </strong>gpt, llm, agent</a></li>
+<li><strong>Abstract: </strong>NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and Prime Intellect's Verifiers. We accomplish this by refactoring NLE to allow saving and restoring game state, configurable game mechanics, and custom observation and action interfaces embedded in modern LLM harnesses (Prime Agent and Claude Code). We also package a new metric BAL$_{min}$ to reward balanced progression in dungeon depth and experience, motivated by successful human runs and designed to limit rewards for agents that descend without gaining experience. Experimentally, interface improvements and continual harness optimization yield modest gains in BAL$_{min}$, reaching approximately 1.5x baseline performance. To demonstrate the utility of checkpointing, we introduce Prime-Agent-Explore (PAE), an orchestrator-based search algorithm that selects saved checkpoints and guides subsequent exploration. Using 30 attempts with full vision, PAE reaches 11.4% BAL$_{min}$ and 34.7% BAL$_{max}$, improving over the single-life baseline by 8.6x and 3.5x, respectively, and exceeding the best of k independent lives with the same number of attempts by 1.6-2.8x. With fog-of-war, PAE reaches 6.0% BAL$_{min}$ and 30.9% BAL$_{max}$, against 4.0% and 13.2% for the strongest single-life entry on the BALROG leaderboard (GPT-6 Astra). We also evaluate PAE on MiniHack, Crafter, and TextWorld, where it improves over a single attempt on all three and reaches the highest reported score on TextWorld.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: On the use and limitations of large language models in historical scholarship</h3>
+<ul>
+<li><strong>Authors: </strong>Holle Meding, Aurel Daugs</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06215">https://arxiv.org/abs/2612.06215</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06215">https://arxiv.org/pdf/2612.06215</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06215]] On the use and limitations of large language models in historical scholarship(https://arxiv.org/abs/2612.06215)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, hallucination</a></li>
+<li><strong>Abstract: </strong>The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs</h3>
+<ul>
+<li><strong>Authors: </strong>Mohit Singh Chauhan, Dylan Bouchard</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.AI, cs.LG</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06243">https://arxiv.org/abs/2612.06243</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06243">https://arxiv.org/pdf/2612.06243</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06243]] Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs(https://arxiv.org/abs/2612.06243)</code><input type="text"></li>
+<li><strong>Keywords: </strong>llm, hallucination, prompt</a></li>
+<li><strong>Abstract: </strong>Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on. We evaluate UQ on watermarked LLMs and find that its performance can drop considerably when confidence scores are computed from watermarked token probabilities or from repeated generations that share the same watermark key, two settings that users of commercial APIs may face. Under SynthID and GumbelSoft, mean AUROC over models and datasets decreases by 0.05--0.09 for token-probability-based scorers and by 0.10--0.15 for self-consistency scorers. To recover the performance of self-consistency scorers, the conventional approach when token probabilities are unavailable, we propose \emph{echoed-salt generation}, a black-box method that prompts the model to begin each sampled response with a distinct random string and discards the string before scoring. Across four watermarking schemes, five open-weight LLMs and four short-form datasets, echoed-salt generation restores the AUROC of self-consistency scorers to within 0.01 of standard sampling without a watermark and recovers most of the lost AUROC on two commercial LLMs.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers</h3>
+<ul>
+<li><strong>Authors: </strong>Sara Rosenthal, Siva Sankalp Patel, Kshitij Fadnis, Sadhana Kumaravel, Danish Contractor</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06258">https://arxiv.org/abs/2612.06258</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06258">https://arxiv.org/pdf/2612.06258</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06258]] PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers(https://arxiv.org/abs/2612.06258)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model, llm, prompt, agent</a></li>
+<li><strong>Abstract: </strong>Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. Reasoning directives and in-context examples are rare, while unsolvable instructions are nearly absent. To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. A synthetic pipeline generates each instruction together with its verifiers and a hardening filter selects the final items. On the 1,300 items outside Unsolvable, the best frontier model scores .37 and the best local model scores .25 STRICT (items passing all verifiers), compared with .70-.95 on existing benchmarks, and models fail most on the gap splits. We release the benchmark and verifiers under the Apache 2.0 license at this https URL.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Learning to Learn Experiential Knowledge</h3>
+<ul>
+<li><strong>Authors: </strong>Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze Brahman, Akari Asai, Hannaneh Hajishirzi, Luke Zettlemoyer</a></li>
+<li><strong>Subjects: </strong>cs.CL, cs.LG</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06319">https://arxiv.org/abs/2612.06319</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06319">https://arxiv.org/pdf/2612.06319</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06319]] Learning to Learn Experiential Knowledge(https://arxiv.org/abs/2612.06319)</code><input type="text"></li>
+<li><strong>Keywords: </strong>language model</a></li>
+<li><strong>Abstract: </strong>Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<h3>Title: Linear? Representation? Hypothesis?</h3>
+<ul>
+<li><strong>Authors: </strong>Benjamin Heinzerling, Kentaro Inui</a></li>
+<li><strong>Subjects: </strong>cs.CL</a></li>
+<li><strong>Abstract URL: </strong><a href="https://arxiv.org/abs/2612.06321">https://arxiv.org/abs/2612.06321</a></li>
+<li><strong>Pdf URL: </strong><a href="https://arxiv.org/pdf/2612.06321">https://arxiv.org/pdf/2612.06321</a></li>
+<li><strong>Copy Paste: </strong><code><input type="checkbox">[[2612.06321]] Linear? Representation? Hypothesis?(https://arxiv.org/abs/2612.06321)</code><input type="text"></li>
+<li><strong>Keywords: </strong>prompt</a></li>
+<li><strong>Abstract: </strong>Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly supports linear decodability, with more variable findings for geometry, transfer, and behavioral control. We illustrate these distinctions through experiments on number representations, finding accurate decoding alongside limited transfer across prompts and unsuccessful interventions based on probe predictions. Our framework can help contextualize existing findings and guide experiments that test explicit representational claims. Since many of these distinctions are independent of linearity, we expect the framework to be useful beyond the LRH.</li>
+<li><strong>摘要：</strong></li>
+</ul>
+
+<button id="copy">Copy All</button>
+</article>
+<script src="../../javascript/clipboard.min.js"></script>
+<script src="../../javascript/clipboard.js"></script>
