@@ -1,8 +1,8 @@
 # arxiv-daily
-updated on 2026-12-10 22:14:03
+updated on 2026-12-11 23:05:44
 | name | count |
 | - | - |
-| user_0 | 210 |
-| user_1 | 90 |
-| user_2 | 42 |
-| user_3 | 80 |
+| user_0 | 186 |
+| user_1 | 84 |
+| user_2 | 54 |
+| user_3 | 85 |
